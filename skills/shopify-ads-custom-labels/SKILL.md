@@ -1,6 +1,6 @@
 ---
 name: shopify-ads-custom-labels
-description: 'Google Shopping custom labels for Shopify with Ryze AI: group products by margin, sales, stock and price for Merchant Center, and split Shopping and Performance Max campaigns. Use when asked "how do I group products in Shopping", "make custom labels for my feed", "split my Performance Max by margin" or "which products need their own campaign".'
+description: 'Google Shopping custom labels for Shopify: group products by margin, sales, stock and price for Merchant Center, and split Shopping and Performance Max campaigns. Use when asked "how do I group products in Shopping", "make custom labels for my feed", "split my Performance Max by margin" or "which products need their own campaign".'
 ---
 
 # Shopify ads custom labels

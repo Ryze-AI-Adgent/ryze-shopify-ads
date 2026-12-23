@@ -1,6 +1,6 @@
 ---
 name: shopify-ads-roas
-description: 'Shopify ROAS and profit check with Ryze AI: compare real store orders with Google Ads and Meta Ads spend, and see what is left after ads and which products cannot pay for their ads. Use when asked "are my ads profitable", "what is my real ROAS", "why do Meta and Shopify show different sales" or "which products lose money on ads". For a planned discount use shopify-ads-promo-planner.'
+description: 'Shopify ROAS and profit check: compare real store orders with Google Ads and Meta Ads spend, and see what is left after ads and which products cannot pay for their ads. Use when asked "are my ads profitable", "what is my real ROAS", "why do Meta and Shopify show different sales" or "which products lose money on ads". For a planned discount use shopify-ads-promo-planner.'
 ---
 
 # Shopify ads ROAS

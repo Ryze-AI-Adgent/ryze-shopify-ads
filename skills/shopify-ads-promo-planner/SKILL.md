@@ -1,6 +1,6 @@
 ---
 name: shopify-ads-promo-planner
-description: 'Shopify sale and discount planner with Ryze AI: see what each product earns at the sale price, the break-even ROAS for your ads, the deepest discount that pays and whether stock is enough. Use when asked "can I afford 25% off", "plan my Black Friday ads", "what ROAS do I need during the sale" or "how deep can I discount". For profit in past weeks use shopify-ads-roas.'
+description: 'Shopify sale and discount planner: see what each product earns at the sale price, the break-even ROAS for your ads, the deepest discount that pays and whether stock is enough. Use when asked "can I afford 25% off", "plan my Black Friday ads", "what ROAS do I need during the sale" or "how deep can I discount". For profit in past weeks use shopify-ads-roas.'
 ---
 
 # Shopify ads promo planner
