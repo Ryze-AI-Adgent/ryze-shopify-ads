@@ -1,6 +1,6 @@
 ---
 name: shopify-ads-conversion-values
-description: 'Checks whether Google Ads and Meta Ads receive the right sale values from a Shopify store: wrong actions counted, a fixed value per order, tax and refunds in the value, and targets that sit below break-even. Use when asked "is my conversion tracking right", "what target ROAS should I set", "why does Google show more revenue than Shopify" or "should I bid on profit".'
+description: 'Shopify conversion tracking check for Google Ads and Meta Ads with Ryze AI: find wrong conversion actions and values, tax and refunds in the value, and a target ROAS below break-even. Use when asked "is my conversion tracking right", "what target ROAS should I set", "why does Google show more revenue than Shopify" or "should I bid on profit".'
 ---
 
 # Shopify ads conversion values

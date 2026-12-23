@@ -1,6 +1,6 @@
 ---
 name: shopify-ads-feed-check
-description: 'Checks a Shopify catalog against the Google Shopping feed: disapproved items, wrong prices, sold out products, missing data, weak titles and descriptions. Sorts the fixes by money and can update product texts in Shopify after a clear yes. Use when asked "fix my Merchant Center disapprovals", "check my product feed", "why are my products not showing in Shopping" or "improve my product titles".'
+description: 'Shopify product feed check for Google Shopping with Ryze AI: find Merchant Center disapprovals, wrong prices, sold out products, missing data and weak product titles and descriptions. Sorts the fixes by money and can update product texts in Shopify after a clear yes. Use when asked "fix my Merchant Center disapprovals", "check my product feed", "why are my products not showing in Shopping" or "improve my product titles".'
 ---
 
 # Shopify ads feed check
