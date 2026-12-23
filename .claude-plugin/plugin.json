@@ -1,8 +1,8 @@
 {
   "name": "ryze-shopify-ads",
   "displayName": "Shopify Ads by Ryze AI",
-  "version": "1.0.0",
-  "description": "Compares real Shopify orders with Google Ads and Meta Ads spend to show profit after ads, checks the Google Shopping feed, plans discounts, builds custom labels and tests conversion values. Works from live data through a Ryze AI account or from your files. It can update product descriptions and SEO texts in your live store, only after you approve each change.",
+  "version": "1.0.1",
+  "description": "Shopify Ads plugin for Claude by Ryze AI, for ecommerce stores with Google Ads, Google Shopping and Meta Ads. Compare Shopify orders with ad spend to see real ROAS (return on ad spend) and profit, check your product feed for Google Merchant Center, plan discounts and promotions, build Shopping custom labels and check conversion values. Works with the Ryze AI Shopify MCP or your files. Ryze AI updates product texts and SEO in your store only after you approve each change.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"
